@@ -17,7 +17,10 @@ const Test = () => {
 
   return (
     <div>
-      <Table data={data} />
+      <Table
+      data={data} 
+      columns={["id" , "price" , "title"]}
+      />
     </div>
   );
 };
